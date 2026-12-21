@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Acliva
+Comment=USPSTF Preventive Care Milestones & Specialist Visit Planner
+Exec=acliva
+Icon=${SNAP}/meta/gui/acliva.png
+Terminal=false
+Type=Application
+Categories=Science;MedicalSoftware;Utility;
